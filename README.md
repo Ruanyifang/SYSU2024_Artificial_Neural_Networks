@@ -1,2 +1,4 @@
 # SYSU2024_Artificial_Neural_Networks
 2024中山大学计算机学院人工神经网络课程资料
+
+授课教师：潘炎
